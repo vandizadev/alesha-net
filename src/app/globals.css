@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* Di sini kita daftarkan warna ALESHA NET */
+  --color-primary: #0B1F3B;
+  --color-primary-hover: #071426;
+  
+  --color-electric: #2563EB;
+  --color-electric-hover: #1d4ed8;
+  
+  --color-secondary: #64748B;
+
+  /* Mengatur container agar otomatis di tengah */
+  --container-center: true;
+  --container-padding: 1.5rem;
+}
+
+/* Settingan dasar HTML */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    /* Menggunakan variabel warna yang kita buat di atas */
+    background-color: white;
+    color: var(--color-primary);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+}
